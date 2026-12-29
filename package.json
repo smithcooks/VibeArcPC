@@ -1,0 +1,20 @@
+{
+  "name": "vibearc-web",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.11.2",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node desktop/scripts/dev.mjs",
+    "dev": "pnpm --filter @vibearc/app dev",
+    "dev:ext": "pnpm --filter @vibearc/extension dev",
+    "dev:ext:firefox": "pnpm --filter @vibearc/extension dev:firefox",
+    "build": "pnpm -r build",
+    "build:site": "pnpm --filter @vibearc/extension package && pnpm --filter @vibearc/app build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "fixtures": "node scripts/capture-fixtures.mjs"
+  }
+}
