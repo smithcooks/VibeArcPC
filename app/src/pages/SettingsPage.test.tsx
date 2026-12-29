@@ -70,8 +70,7 @@ describe('SettingsPage colophon', () => {
     expect(footer!.textContent).toContain('VibeArc Desktop v1.11.0');
     expect(footer!.textContent).toContain('GitHub');
     expect(footer!.textContent).toContain('Developer');
-    expect(footer!.textContent).toContain('Discord');
-    expect(footer!.textContent).toContain('Website');
+    expect(footer!.textContent).toContain('Releases');
     expect(footer!.textContent).toContain('~YouTube Music & Listen Together Backend');
 
     const githubLink = Array.from(footer!.querySelectorAll('a')).find((a) => a.textContent === 'GitHub')!;

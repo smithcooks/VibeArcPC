@@ -60,13 +60,12 @@ function ConnectLinkRow() {
 }
 
 const DESKTOP_DETAIL = desktop?.platform === 'darwin' ? 'Menu bar' : 'System tray';
-const DEVELOPER_HREF = 'https://github.com/kushagrasinghx';
+const DEVELOPER_HREF = 'https://github.com/smithcooks';
 const DESKTOP_DEVELOPER_HREF = 'https://github.com/smithcooks/VibeArcPC/graphs/contributors';
 const COLOPHON_LINKS = [
   { label: 'GitHub', href: 'https://github.com/smithcooks/VibeArcPC' },
   { label: 'Developer', href: desktop || config.desktop ? DESKTOP_DEVELOPER_HREF : DEVELOPER_HREF },
-  { label: 'Discord', href: 'https://discord.gg/pDdKfrdHY6' },
-  { label: 'Website', href: 'https://vibearc.kushagrasingh.in/' },
+  { label: 'Releases', href: 'https://github.com/smithcooks/VibeArcPC/releases' },
 ] as const;
 
 /** Main settings page, mirroring the Android SettingsSheet layout. */

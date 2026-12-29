@@ -4,9 +4,9 @@
  * of its installers this machine takes. updates.ts does the fetching,
  * downloading and installing.
  *
- * Releases come from this repository only (smithcooks/VibeArcPC): the
- * Android app's releases in kushagrasinghx/VibeArc carry their own
- * version numbers and never a desktop installer to update to.
+ * Releases come from this repository only (smithcooks/VibeArcPC), so an
+ * update check never strays into another project's version numbers and
+ * finds no desktop installer to update to.
  */
 
 export const UPDATE_REPO = 'smithcooks/VibeArcPC';

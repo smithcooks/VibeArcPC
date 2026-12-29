@@ -3,7 +3,7 @@
 # .github/workflows/desktop.yml, one runner per OS.
 appId: in.vibearc.desktop
 productName: VibeArc
-copyright: Copyright © Kushagra Singh
+copyright: Copyright © smith nirmal
 directories:
   output: release
   buildResources: build
@@ -50,7 +50,7 @@ linux:
   # The package name (@vibearc/desktop) can't name a file; Linux programs are lowercase.
   executableName: vibearc
   category: AudioVideo;Audio;Player
-  maintainer: Kushagra Singh
+  maintainer: smith nirmal
   synopsis: Music player for YouTube Music
   target:
     - target: AppImage

@@ -1,7 +1,7 @@
 # Build VibeArc Web: a React + Vite web player with a companion browser extension
 
 > [!NOTE]
-> This is the original build brief, written while this code lived under `web/` in [kushagrasinghx/VibeArc](https://github.com/kushagrasinghx/VibeArc). Paths to this code are now relative to this repository's root. The Kotlin reference (`shared/`, `app/`, `backend/` where the brief says "Kotlin") is in the Android repository.
+> This is the original build brief, written while this code lived under `web/`. Paths to this code are now relative to this repository's root. Where the brief says "Kotlin" or mentions `shared/`, `app/`, `backend/` as Android sources, it refers to the phone app's codebase.
 
 You are building the web version of VibeArc, an existing Android/desktop music player whose code is in this repository. The web app streams from YouTube Music and from user-added HTTP addons, has Listen Together and Replay, and has YouTube Music, Spotify and Discord integrations. A companion browser extension does the networking and sign-in work that a web page isn't allowed to do. The UI replicates the Apple Music web player (music.apple.com).
 
@@ -303,7 +303,7 @@ Port the request and response shapes, caching (shared calls with manifest and st
 
 ## 8. Listen Together
 
-Server: `https://api.vibearc.kushagrasingh.in`, the Go server in `backend/`. Read `backend/README.md` in full first: the anchor-and-offset sync model is the whole design.
+Server: `https://api.vibearc.in`, the Go server in `backend/`. Read `backend/README.md` in full first: the anchor-and-offset sync model is the whole design.
 
 ### 8.1 Server API
 - REST:

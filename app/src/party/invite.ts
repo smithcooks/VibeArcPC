@@ -1,10 +1,10 @@
 /**
- * Party invites (JamInviteLink.kt): `https://vibearc.kushagrasingh.in/invite/<CODE>`,
+ * Party invites (JamInviteLink.kt): `https://vibearc.in/invite/<CODE>`,
  * optionally `?server=<custom server>`, and `vibearc://party/<CODE>`. On the
  * web the first is a route of this app (`/invite/:code`).
  */
 
-export const INVITE_ORIGIN = 'https://vibearc.kushagrasingh.in';
+export const INVITE_ORIGIN = 'https://vibearc.in';
 export const CODE_LENGTH = 6;
 
 /** Letters and digits only, upper case; null unless it's six of them. */

@@ -14,20 +14,29 @@
 [![Latest release](https://img.shields.io/github/v/release/smithcooks/VibeArcPC?style=for-the-badge&labelColor=0d1117)](https://github.com/smithcooks/VibeArcPC/releases)
 [![License](https://img.shields.io/github/license/smithcooks/VibeArcPC?style=for-the-badge&labelColor=0d1117)](https://github.com/smithcooks/VibeArcPC/blob/main/LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/smithcooks/VibeArcPC/total?style=for-the-badge&labelColor=0d1117)](https://github.com/smithcooks/VibeArcPC/releases)
-[![Listening now](https://api.vibearc.kushagrasingh.in/api/stats/live/badge.svg)](https://api.vibearc.kushagrasingh.in/api/stats/live)
 
 <br/>
 
-[**Features**](#features) · [**Contributing**](#contributing) · [**Disclaimer**](#disclaimer)
+[**Download**](#download) · [**Features**](#features) · [**Contributing**](#contributing) · [**Disclaimer**](#disclaimer)
 
 <br/>
 
-Looking for the phone, TV or watch app? It lives in **[kushagrasinghx/VibeArc](https://github.com/kushagrasinghx/VibeArc)**.
+Maintained by **[@smithcooks](https://github.com/smithcooks)**.
 
 </div>
 
 > [!IMPORTANT]
 > VibeArc is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
+
+---
+
+<div align="center">
+
+<h1><a id="download"></a>Download</h1>
+
+Grab the latest installer from **[smithcooks/VibeArcPC Releases](https://github.com/smithcooks/VibeArcPC/releases)** — Windows ships as an NSIS installer, macOS as a DMG and Linux as an AppImage or `.deb`.
+
+</div>
 
 ---
 
@@ -82,7 +91,7 @@ Looking for the phone, TV or watch app? It lives in **[kushagrasinghx/VibeArc](h
 
 <h1><a id="contributing"></a>Contributing</h1>
 
-We welcome contributions to VibeArc! Please review the [Contributing Guide](https://github.com/kushagrasinghx/VibeArc/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/kushagrasinghx/VibeArc/blob/main/CODE_OF_CONDUCT.md) before submitting a Pull Request.
+We welcome contributions to VibeArc! Please open a Pull Request against **[smithcooks/VibeArcPC](https://github.com/smithcooks/VibeArcPC)** and describe what you changed and why.
 
 ### Thanks to all contributors ❤
 
