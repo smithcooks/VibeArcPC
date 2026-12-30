@@ -26,12 +26,12 @@ export const settingsUi = {
   /** A row's name where the control follows it rather than the label wrapping both. */
   rowLabel: 'flex-1',
   rowDetail: 'type-callout text-secondary',
-  value: 'inline-flex items-center gap-1.5 text-right type-body-reduced text-secondary',
+  value: 'inline-flex min-w-0 items-center gap-1.5 text-right type-body-reduced text-secondary',
   dot: 'size-2 rounded-full bg-green',
 
-  /** Download rows: browser logo, title and detail, chevron. */
+  /** Download rows: browser logo, title and detail, chevron (state column shrinkable, as `integration`). */
   download:
-    'relative grid grid-cols-[28px_minmax(0,1fr)_auto] items-center gap-x-4 px-4 py-[11px] hover:bg-quinary hairline-[60px]',
+    'relative grid grid-cols-[28px_minmax(6rem,1fr)_minmax(0,auto)] items-center gap-x-4 px-4 py-[11px] hover:bg-quinary hairline-[60px]',
   updateDot: 'size-2.5 justify-self-center rounded-full bg-key',
   downloadText: 'flex min-w-0 flex-col gap-0.5',
   downloadTitle: 'type-title-3-emphasized text-key',
@@ -39,12 +39,17 @@ export const settingsUi = {
   chevron: 'text-tertiary',
   steps: 'mx-4 mt-2.5 list-decimal ps-[18px] type-body-tall text-secondary [&>li+li]:mt-1',
 
-  /** Integration rows: a coloured app-icon square, the name, the state. */
-  integration: `${integration} grid-cols-[24px_minmax(0,1fr)_auto]`,
+  /*
+   * The name column keeps a floor (6rem) and the state column can shrink
+   * (minmax(0,auto)): with a long state ("YouTube Music, Spotify, Discord
+   * and more") the state used to claim its full max-content width, collapse
+   * the name to 0px and let the name's text spill over the state.
+   */
+  integration: `${integration} grid-cols-[24px_minmax(6rem,1fr)_minmax(0,auto)]`,
   /** An integration row without the icon square. */
-  integrationPlain: `${integration} grid-cols-[minmax(0,1fr)_auto]`,
+  integrationPlain: `${integration} grid-cols-[minmax(6rem,1fr)_minmax(0,auto)]`,
   integrationIcon: 'grid size-6 place-items-center rounded-[6px] text-white',
-  integrationName: 'min-w-0',
+  integrationName: 'min-w-0 truncate',
   /** Settings: an integration row that opens a page of its own. */
   linkRow: 'w-full cursor-pointer text-start hover:bg-quaternary',
   /** A row's own action, after its status (Connect, Disconnect). */
