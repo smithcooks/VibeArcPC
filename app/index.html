@@ -20,13 +20,9 @@
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
     <title>VibeArc</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <!-- DM Sans is the app's typeface (docs/apple-music-dom.md, "Font"). -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..800&display=swap"
-    />
+    <!-- DM Sans is the app's typeface (docs/apple-music-dom.md, "Font"); it is
+         bundled as woff2 in src/assets/fonts (@font-face in styles/global.css),
+         so nothing is fetched from fonts.googleapis.com at run time. -->
   </head>
   <body>
     <div id="root"></div>

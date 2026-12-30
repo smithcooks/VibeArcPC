@@ -79,6 +79,8 @@ await build({
 });
 
 cpSync(`${root}src/tray.html`, `${root}out/tray.html`);
+// The tray's DM Sans files, referenced by tray.html as ./fonts/*.woff2.
+cpSync(`${root}src/fonts`, `${root}out/fonts`, { recursive: true });
 
 buildNativeAudio();
 
