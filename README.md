@@ -36,6 +36,8 @@ Maintained by **[@smithcooks](https://github.com/smithcooks)**.
 
 Grab the latest installer from **[smithcooks/VibeArcPC Releases](https://github.com/smithcooks/VibeArcPC/releases)** — Windows ships as an NSIS installer, macOS as a DMG and Linux as an AppImage or `.deb`.
 
+On Android? Get **[VibeArc for Mobile](https://github.com/smithcooks/VibeArc)** from its own repository — the APKs live on its releases page.
+
 </div>
 
 ---
