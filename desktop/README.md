@@ -49,7 +49,7 @@ This writes the installer for the current OS to `release/`. CI (`.github/workflo
 - **macOS**: DMG (Apple silicon and Intel), ad-hoc signed
 - **Linux**: AppImage and .deb (x64)
 
-A push to `main` or a pull request builds all three and keeps the installers as run artifacts. *Run workflow* does the same on any branch and adds `SHA256SUMS` and build provenance attestations. When a GitHub release is published, the workflow builds with the version from the tag (`v1.10` becomes `1.10.0`), signs where the signing secrets exist, and attaches the installers and `SHA256SUMS` to that release. A release build needs the repository secrets `VITE_PARTY_SERVER_URL` and `VIBEARC_ADDON_AUTH_URL`.
+A push to `main` or a pull request builds all three and keeps the installers as run artifacts. *Run workflow* does the same on any branch and adds `SHA256SUMS` and build provenance attestations. When a GitHub release is published, the workflow builds with the version from the tag (`v1.10` becomes `1.10.0`), signs where the signing secrets exist, and attaches the installers and `SHA256SUMS` to that release. A release build works without any secrets; setting `VITE_PARTY_SERVER_URL` and `VIBEARC_ADDON_AUTH_URL` turns on Listen Together and addon auth in the shipped installers instead of leaving them on placeholder addresses.
 
 The icon is `build/icon.png`, rendered from `app/public/favicon.svg` by `corepack pnpm --dir desktop icon`.
 
