@@ -2,8 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { agree, Channel, generateKeyPair, pairingCode, pairingKey, sessionKeys, transcript } from './crypto';
 
 /**
- * The same vector as the phone's ConnectCryptoTest. A difference between the
- * two is a phone and a PC that can never pair: change both or neither.
+ * The protocol's own test vector. The transcript, pairing code and session
+ * keys are derived from the `vibearc-connect/v1` context strings in crypto.ts,
+ * so they pin that branding: a change to those strings changes every value
+ * below. Change both or neither.
  */
 const hex = (s: string) => Buffer.from(s, 'hex');
 
@@ -21,17 +23,17 @@ describe('Connect crypto', () => {
     expect(shared.toString('hex')).toBe('ccfc261f58193c98ca4ad4a53bbac6f0ee29bc4d48438090446908622ca79af6');
 
     const script = transcript('pc-1', 'phone-1', clientNonce, serverNonce, client.pub, server.pub);
-    expect(script.toString('hex')).toBe('917f3df64a233368e3e6fd15c9a0299a88097a7e5f5c85373af37c212eb2cecd');
-    expect(pairingCode(shared, script)).toBe('015679');
+    expect(script.toString('hex')).toBe('5e0c5b7d0f143aafa39a83cab2239ea4da17fde34144dbefd677103b31d22ae3');
+    expect(pairingCode(shared, script)).toBe('178162');
 
     const key = pairingKey(shared, script);
-    expect(key.toString('hex')).toBe('4395c41fe2edb50476682d294cc441beb83c3721cb756b86afe3a516db84d6bb');
+    expect(key.toString('hex')).toBe('69156e1c9c6ac5cb6f5d5dc5ac9360b6e109ac5afc36d2df2e8083851c1a2b37');
     const [c2s, s2c] = sessionKeys(key, clientNonce, serverNonce);
-    expect(c2s.toString('hex')).toBe('5a1cc364da8fec0cff7e5e1e14bab99412c950ea5b07f52ebad3144feed8c4cd');
-    expect(s2c.toString('hex')).toBe('5e0773202f352971f0ee9669dadf26d312e69dcb487e563f048af3bf45471565');
+    expect(c2s.toString('hex')).toBe('c9208c2136c67f5b8a3f3685e255a47a5417952fd5fde48406d96a75973a1569');
+    expect(s2c.toString('hex')).toBe('58241221f5c9cde3047d834e77e95740427efd62c3d72d39b798f0baf1f74751');
 
     const frame = new Channel(c2s, s2c).seal(Buffer.from('{"t":"ready"}'));
-    expect(frame.toString('hex')).toBe('0000000000000001127adc3851297a36a8a24bdb9988b8f379cba30a0503bff86b86cd81b0');
+    expect(frame.toString('hex')).toBe('0000000000000001a3d9086fb849f55c42b5402b875510590c05bde0b1f47ece446426d9fa');
     const phone = new Channel(s2c, c2s);
     expect(phone.open(frame)?.toString()).toBe('{"t":"ready"}');
     expect(phone.open(frame)).toBeNull();
